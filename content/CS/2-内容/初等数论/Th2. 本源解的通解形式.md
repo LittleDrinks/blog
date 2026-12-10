@@ -40,6 +40,8 @@ $$
 > 于是 $\beta_i=k\alpha_i$ 或 $\gamma_i=k\alpha_i$，构造 $u=(a,c)$ 和 $v=(b,c)$
 > 显然满足 $(u,v)=1$，且 $a=u^k,b=v^k$ 证毕
 
+^c55546
+
 > [!note]
 >  $(a,b)=1\Rightarrow (a\,\cdot1,b)=(a(a,b),b)=(a^2,ab,b)=(a^2,b)=1$
 
