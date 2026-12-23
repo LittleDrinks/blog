@@ -8,7 +8,7 @@ date: 2026-12-22T15:48:11
 publish: true
 ---
 求解 $ax\equiv b\pmod m$
-当 $(a,m)\mid b$ 时，在有解的前提下，其有 $(a,m)$ 个解
+当 $(a,m)\mid b$ 时有解，在有解的前提下，其有 $(a,m)$ 个解
 注意 $ax\equiv b\pmod m$ 等价于 $m\mid ax-b$，即 $ax+my=b$
 由不定方程的解知 ，当 $(a,m)\mid b$ 时有解，且
 $$
